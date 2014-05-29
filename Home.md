@@ -141,10 +141,12 @@
         setting the desired DDA_LISTENING_PORT
 
 * Launch the Matlab Statistical Data Analyzer
+
     ```
     sudo ./run_main.sh
     ```
 * Launch the Weka Statistical Data Analyzer
+
     ```
     java -jar sda-weka-1.0-jar-with-dependencies port
     ```
