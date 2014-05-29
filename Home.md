@@ -128,6 +128,7 @@
 		#csparql_engine.inference_rule_file=inference_rules_files/transitive.rules
 		```
         setting the desired DDA_LISTENING_PORT
+
 * Launch the Matlab Statistical Data Analyzer (to do)
 * Launch the Weka Statistical Data Analyzer (to do)
 * Launch the Monitoring Manager
