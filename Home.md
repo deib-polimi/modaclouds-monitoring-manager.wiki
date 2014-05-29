@@ -139,7 +139,6 @@
     java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0-jar-with-dependencies.jar VM_URI
     ```
     where VM_URI should be replaced with the URI of the machine
-
 * Launch the Monitoring Manager
 
     ```
@@ -164,6 +163,8 @@
         java_sda_server.address=WEKA_SDA_ADDRESS
         ```
         where addresses and ports should be replaced with the actual values.
+* Launch the Metrics Observer (Graphite)
+_to do_
 
 ## Vienna Demo
 * Follow the [Installation instructions](#installation-instructions)
