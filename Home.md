@@ -129,8 +129,17 @@
 		```
         setting the desired DDA_LISTENING_PORT
 
-* Launch the Matlab Statistical Data Analyzer (to do)
-* Launch the Weka Statistical Data Analyzer (to do)
+* Launch the Matlab Statistical Data Analyzer
+    _to do_
+* Launch the Weka Statistical Data Analyzer
+    _to do_
+* Launch a Data Collector instance on every machine where the application to be monitored is running
+
+    ```
+    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0-jar-with-dependencies.jar VM_URI
+    ```
+    where VM_URI should be replaced with the URI of the machine
+
 * Launch the Monitoring Manager
 
     ```
@@ -142,7 +151,7 @@
         kb_server.port=KB_LISTENING_PORT
         kb_server.address=KB_IP_ADDRESS
         ```
-        where KB_IP_ADDRESS and KB_LISTENING_PORT should be replaced with the actual IP address and listening port of the KB.
+        where KB_IP_ADDRESS and KB_LISTENING_PORT should be replaced with the actual IP address and listening port of the KB
     * monitoring_manager.properties:
 
         ```
@@ -157,20 +166,85 @@
         where addresses and ports should be replaced with the actual values.
 
 ## Vienna Demo
-* Follow the [Installation instructions](#installation-instructions).
-* Upload the deployment model to the KB:
+* Follow the [Installation instructions](#installation-instructions)
+* Upload the deployment model to the KB
     * Browse to http://KB_IP_ADDRESS:KB_LISTENING_PORT/sparql.tpl
-    * Perform the following SPARQL update:
+    * Perform the following SPARQL update
 
         ```
         PREFIX mo:<http://www.modaclouds.eu/rdfs/1.0/monitoring/> INSERT DATA { mo:FrontendVM-1 a mo:VM . mo:FrontendVM-1 mo:id "FrontendVM" . mo:FrontendVM-1 mo:cloudProvider "Amazon" . mo:FrontendVM-1 mo:numberOfCpus "1" . mo:FrontendVM-1 mo:started "true" . }
         ```
-    * Alternatively, use the s-update script provided in the Fuseki installation directory:
+    * Alternatively, use the s-update script provided in the Fuseki installation directory
 
         ```
         jena-fuseki-1.0.1/s-update --service http://KB_IP_ADDRESS:KB_LISTENING_PORT/modaclouds/kb/update --file=query_file.ru
         ```
         where query_file.ru is a file containing the update query above.
-* Launch a data collector instance on the machine you want to monitor (to do)
-* Launch Graphite (to do)
-(to do)
+* Launch a data collector instance on the machine you want to monitor the CPU passing the URI of the machine (it must be the same URI used in the deployment model uploaded to the KB)
+
+    ```
+    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0-jar-with-dependencies.jar http://www.modaclouds.eu/rdfs/1.0/monitoring/FrontendVM-1
+    ```
+* Launch the textual observer available at this [link](https://www.dropbox.com/s/ki48alit56w4igy/jsonObserver-PORT8123.jar)
+    ```
+    java -jar jsonObserver-PORT8123.jar
+    ```
+    which will listen on port 8123 and print whatever receives at path /v1/results
+* Launch the Metrics Explorer (Graphite)
+    _to do_
+* Install the following rule on the Monitoring Platform
+
+    ```xml
+    <monitoringRules xmlns="http://www.modaclouds.eu/xsd/1.0/monitoring_rules_schema">
+		<monitoringRule timeWindow="15" timeStep="15" label="CPU Forecast rule" id="cpuFCRule">
+			<monitoredTargets>
+				<monitoredTarget class="VM" id="FrontendVM"/>
+			</monitoredTargets>
+			<collectedMetric metricName="CpuUtilization" inherited="false">
+				<parameter name="samplingProbability">1</parameter>
+				<parameter name="samplingTime">5</parameter>
+			</collectedMetric>
+			<metricAggregation aggregateFunction="ForecastingTimeSeriesARMA" groupingClass="CloudProvider">
+				<parameter name="returnedMetric">CpuForecast</parameter>
+				<parameter name="autoregressive">1</parameter>
+				<parameter name="movingAverage">1</parameter>
+				<parameter name="forecastPeriod">5</parameter>
+			</metricAggregation>
+			<condition>METRIC &gt;= 0.2</condition>
+			<actions>
+				<action name="OutputMetric">
+					<parameter name="name">CpuForecastViolation</parameter>
+				</action>
+			</actions>
+		</monitoringRule>
+	</monitoringRules>
+    ```
+    using the [API](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/api.md) provided by the monitoring manager
+
+    ```
+    POST http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/monitoring-rules
+    ```
+    passing the above monitoring rule as body of the request
+* Retrieve the observable metrics
+ 
+    ```
+    GET http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/metrics
+    ```
+* Attach the textual observer to the metric computed by the monitoring rule
+ 
+    ```
+    POST http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/metrics/CpuForecastViolation
+    ```
+    passing the URL of the textual observer: http://TEXTUAL_OBSERVER_ADDRESS:8123/v1/results
+* Attach the metrics explorer to the metric computed by the monitoring rule
+ 
+    ```
+    POST http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/metrics/CpuForecastViolation
+    ```
+    passing the URL of the textual observer: http://METRICS_EXPLORER_ADDRESS:9998/graphiteMetricsService/sendMetrics
+* Load the CPU of the monitoring machine. For example running the following command:
+
+    ```
+    dd if=/dev/zero of=/dev/null
+    ```
+* Whenever the predicted CPU is greater than 20%, both the textual observer and graphite will receive and output the computed metric
