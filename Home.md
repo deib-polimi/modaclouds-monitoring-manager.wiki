@@ -1,7 +1,7 @@
-# Ready To Go Installation
+# Monitoring Platform
 
-## Knowledge Base
-* Launch Fuseki Server
+## Ready to go installation
+* Launch the Knowledge Base
 ```
 ./fuseki-server --update --port=KB-LISTENING-PORT --config=moda_fuseki_configuration.ttl
 ```
@@ -37,7 +37,7 @@ where moda_fuseki_configuration.ttl is the following configuration file:
 ```
 You can change the datastore location folder modifying the tdb_location property (currently "modaclouds_kb_ds").
 
-# Vienna Demo
+## Vienna Demo
 * Follow the [[Ready To Go Installation]]
 * Upload the deployment model to the KB:
 ```
