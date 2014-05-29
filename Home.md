@@ -230,18 +230,18 @@
     ```
     GET http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/metrics
     ```
-* Attach the textual observer to the metric computed by the monitoring rule
+* Attach the textual observer as observer of the metric defined by the monitoring rule action
  
     ```
     POST http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/metrics/CpuForecastViolation
     ```
     passing the URL of the textual observer: http://TEXTUAL_OBSERVER_ADDRESS:8123/v1/results
-* Attach the metrics explorer to the metric computed by the monitoring rule
+* Attach the metrics explorer as observer of the metric defined by the monitoring rule action
  
     ```
     POST http://MONITORING_MANAGER_ADDRESS:MONITORING_MANAGER_LISTENING_PORT/v1/metrics/CpuForecastViolation
     ```
-    passing the URL of the textual observer: http://METRICS_EXPLORER_ADDRESS:9998/graphiteMetricsService/sendMetrics
+    passing the URL of the metrics explorer: http://METRICS_EXPLORER_ADDRESS:9998/graphiteMetricsService/sendMetrics
 * Load the CPU of the monitoring machine. For example running the following command:
 
     ```
