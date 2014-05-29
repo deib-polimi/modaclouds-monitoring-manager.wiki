@@ -148,7 +148,7 @@
 * Launch the Weka Statistical Data Analyzer
 
     ```
-    java -jar sda-weka-1.0-jar-with-dependencies port
+    java -jar sda-weka-1.0-jar-with-dependencies <port>
     ```
 * Launch a Data Collector instance on every machine where the application to be monitored is running
 
