@@ -38,7 +38,7 @@ where moda_fuseki_configuration.ttl is the following configuration file:
 You can change the datastore location folder modifying the tdb_location property (currently "modaclouds_kb_ds"). The folder will be automatically created.
 
 ## Vienna Demo
-* Follow the [Ready to go installation](ready-to-go-installation).
+* Follow the [Ready to go installation](#ready-to-go-installation).
 * Upload the deployment model to the KB:
 ** Browse to http://KB_IP_ADDRESS:KB_LISTENING_PORT/sparql.tpl
 ** Perform the following SPARQL update:
