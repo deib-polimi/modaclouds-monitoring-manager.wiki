@@ -1,5 +1,16 @@
 # Monitoring Platform
 
+## Components
+* [Monitoring Manager](https://github.com/deib-polimi/modaclouds-monitoring-manager)
+* Knowledge Base (KB): [Fuseki](http://jena.apache.org/documentation/serving_data/index.html), Apache product, development code base available from SVN (https://svn.apache.org/repos/asf/jena/)
+* [Deterministic Data Analyzer (DDA)](https://github.com/streamreasoning/rsp-services-csparql)
+* [Matlab Statistical Data Analyzer (Matlab-SDA)](https://github.com/imperial-modaclouds/modaclouds-sda)
+* [Weka Statistical Data Analyzer (Weka-SDA)](https://github.com/imperial-modaclouds/modaclouds-sda-weka)
+* [Data Collectors (DC)](https://github.com/imperial-modaclouds/modaclouds-data-collectors)
+* [Application Level DC](https://github.com/deib-polimi/modaclouds-app-level-dc)
+* [Textual Observer](https://www.dropbox.com/s/ki48alit56w4igy/jsonObserver-PORT8123.jar)
+* Metrics Explorer (Graphite)
+
 ## Installation instructions
 * Launch the Knowledge Base
     ```
@@ -186,7 +197,7 @@ _to do_
     ```
     java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0-jar-with-dependencies.jar http://www.modaclouds.eu/rdfs/1.0/monitoring/FrontendVM-1
     ```
-* Launch the textual observer available at this [link](https://www.dropbox.com/s/ki48alit56w4igy/jsonObserver-PORT8123.jar)
+* Launch the textual observer
     ```
     java -jar jsonObserver-PORT8123.jar
     ```
