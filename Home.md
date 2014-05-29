@@ -45,7 +45,7 @@ You can change the datastore location folder modifying the tdb_location property
 ```
 PREFIX mo:<http://www.modaclouds.eu/rdfs/1.0/monitoring/> INSERT DATA { mo:FrontendVM-1 a mo:VM . mo:FrontendVM-1 mo:id "FrontendVM" . mo:FrontendVM-1 mo:cloudProvider "Amazon" . mo:FrontendVM-1 mo:numberOfCpus "1" . mo:FrontendVM-1 mo:started "true" . }
 ```
-** Alternatively, use the s-update script provided in the Fuseki installation directory:
+    * Alternatively, use the s-update script provided in the Fuseki installation directory:
 ```
 /s-update --service http://KB_IP_ADDRESS:KB_LISTENING_PORT/modaclouds/kb/update --file=query_file.ru
 ```
