@@ -142,10 +142,7 @@
 
 * Launch the Matlab Statistical Data Analyzer
     * Requirements
-      
-        It is recommended that SDAs are executed inside an Ubuntu 12.04 VM. They can run under other       
-        operating systems, but our testing and installation instructions are focused on this distribution.  
-        Please download and install the following software before using the SDAs component:
+    
         * JDK 1.7 or higher from http://www.java.com/
         * Matlab Compiler Runtime (MCR) version R2013a from http://www.mathworks.co.uk/products/compiler/mcr/
         * xorg and openbox packages: sudo apt-get install xorg openbox (Debian)
