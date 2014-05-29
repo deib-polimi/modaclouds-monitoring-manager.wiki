@@ -2,7 +2,7 @@
 
 ## Components
 * [Monitoring Manager](https://github.com/deib-polimi/modaclouds-monitoring-manager)
-* Knowledge Base (KB): [Fuseki](http://jena.apache.org/documentation/serving_data/index.html), Apache product, development code base available from SVN (https://svn.apache.org/repos/asf/jena/)
+* Knowledge Base (KB): [Fuseki](http://jena.apache.org/documentation/serving_data/index.html), Apache product
 * [Deterministic Data Analyzer (DDA)](https://github.com/streamreasoning/rsp-services-csparql)
 * [Matlab Statistical Data Analyzer (Matlab-SDA)](https://github.com/imperial-modaclouds/modaclouds-sda)
 * [Weka Statistical Data Analyzer (Weka-SDA)](https://github.com/imperial-modaclouds/modaclouds-sda-weka)
