@@ -40,8 +40,8 @@ You can change the datastore location folder modifying the tdb_location property
 ## Vienna Demo
 * Follow the [Ready to go installation](#ready-to-go-installation).
 * Upload the deployment model to the KB:
-** Browse to http://KB_IP_ADDRESS:KB_LISTENING_PORT/sparql.tpl
-** Perform the following SPARQL update:
+    * Browse to http://KB_IP_ADDRESS:KB_LISTENING_PORT/sparql.tpl
+    * Perform the following SPARQL update:
 ```
 PREFIX mo:<http://www.modaclouds.eu/rdfs/1.0/monitoring/> INSERT DATA { mo:FrontendVM-1 a mo:VM . mo:FrontendVM-1 mo:id "FrontendVM" . mo:FrontendVM-1 mo:cloudProvider "Amazon" . mo:FrontendVM-1 mo:numberOfCpus "1" . mo:FrontendVM-1 mo:started "true" . }
 ```
