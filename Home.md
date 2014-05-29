@@ -1,6 +1,6 @@
 # Monitoring Platform
 
-## Ready to go installation
+## Installation instructions
 * Launch the Knowledge Base
     ```
     jena-fuseki-1.0.1/fuseki-server --update --port=KB_LISTENING_PORT --config=moda_fuseki_configuration.ttl
@@ -157,7 +157,7 @@
         where addresses and ports should be replaced with the actual values.
 
 ## Vienna Demo
-* Follow the [Ready to go installation](#ready-to-go-installation).
+* Follow the [Installation instructions](#installation-instructions).
 * Upload the deployment model to the KB:
     * Browse to http://KB_IP_ADDRESS:KB_LISTENING_PORT/sparql.tpl
     * Perform the following SPARQL update:
