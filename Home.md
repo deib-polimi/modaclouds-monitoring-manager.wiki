@@ -3,7 +3,7 @@
 ## Ready to go installation
 * Launch the Knowledge Base
     ```
-    ./fuseki-server --update --port=KB-LISTENING-PORT --config=moda_fuseki_configuration.ttl
+    jena-fuseki-1.0.1/fuseki-server --update --port=KB-LISTENING-PORT --config=moda_fuseki_configuration.ttl
     ```
     where moda_fuseki_configuration.ttl is the following configuration file:
     ```
@@ -35,6 +35,98 @@
          .
     ```
     You can change the datastore location folder modifying the tdb_location property (currently "modaclouds_kb_ds"). The folder will be automatically created.
+* Launch the Deterministic Data Analyzer
+
+    ```
+    java -jar rsp-services-csparql-0.4.3.jar
+    ```
+    having in the same folder the following files
+    * logback.xml:
+
+        ```xml
+        <configuration>
+
+			<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+					<level>ERROR</level>
+				</filter>
+				<encoder>
+					<pattern>
+						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
+					</pattern>
+				</encoder>
+			</appender>
+			<appender name="FILE_ERROR" class="ch.qos.logback.core.FileAppender">
+				<file>log/csparql_server_error.log</file>
+				<append>true</append>
+				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+					<level>ERROR</level>
+				</filter>
+				<encoder>
+					<pattern>
+						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
+					</pattern>
+				</encoder>
+			</appender>
+			<appender name="FILE_DEBUG" class="ch.qos.logback.core.FileAppender">
+				<file>log/csparql_server_debug.log</file>
+				<append>true</append>
+				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+					<level>DEBUG</level>
+				</filter>
+				<encoder>
+					<pattern>
+						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
+					</pattern>
+				</encoder>
+			</appender>
+			<appender name="CSPARQL_ENGINE" class="ch.qos.logback.core.FileAppender">
+				<file>log/csparql_engine_perferomance.log</file>
+				<append>true</append>
+				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+					<level>DEBUG</level>
+				</filter>
+				<encoder>
+					<pattern>
+						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
+					</pattern>
+				</encoder>
+			</appender>
+
+			<logger name="eu.larkc.csparql.sparql.jena.JenaEngine">
+				<appender-ref ref="CSPARQL_ENGINE" />
+			</logger>
+	
+			<logger name="org.apache.jena.riot.*" level="OFF" />
+	
+			<logger name="ch.qos.logback.*" level="OFF" />
+
+			<root level="DEBUG">
+				<appender-ref ref="STDOUT" />
+			</root>
+			<root level="ERROR">
+				<appender-ref ref="FILE_ERROR" />
+			</root>
+			<root level="DEBUG">
+				<appender-ref ref="FILE_DEBUG" />
+			</root>
+
+		</configuration>
+    ```
+    * setup.properties:
+
+		```
+		#Rest server properties
+		csparql_server.port=8175
+		csparql_server.version=0.4.3
+		csparql_server.host_name=http://www.modaclouds.eu/monitoring
+		#Csparql Engine properties
+		csparql_engine.enable_timestamp_function=true
+		csparql_engine.send_empty_results=false
+		csparql_engine.activate_inference=false
+		#If inference is activated set the rules file path (or URL). The default reasoner is RDFS.
+		#csparql_engine.inference_rule_file=inference_rules_files/transitive.rules
+		```
 
 ## Vienna Demo
 * Follow the [Ready to go installation](#ready-to-go-installation).
@@ -48,6 +140,6 @@
     * Alternatively, use the s-update script provided in the Fuseki installation directory:
 
         ```
-        /s-update --service http://KB_IP_ADDRESS:KB_LISTENING_PORT/modaclouds/kb/update --file=query_file.ru
+        jena-fuseki-1.0.1/s-update --service http://KB_IP_ADDRESS:KB_LISTENING_PORT/modaclouds/kb/update --file=query_file.ru
         ```
         where query_file.ru is a file containing the update query above.
