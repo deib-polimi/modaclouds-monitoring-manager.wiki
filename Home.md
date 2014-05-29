@@ -141,9 +141,13 @@
         setting the desired DDA_LISTENING_PORT
 
 * Launch the Matlab Statistical Data Analyzer
-    _to do_
+    ```
+    sudo ./run_main.sh
+    ```
 * Launch the Weka Statistical Data Analyzer
-    _to do_
+    ```
+    java -jar sda-weka-1.0-jar-with-dependencies port
+    ```
 * Launch a Data Collector instance on every machine where the application to be monitored is running
 
     ```
