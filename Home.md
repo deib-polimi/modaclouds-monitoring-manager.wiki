@@ -50,7 +50,7 @@
 * Upload the [ontology](https://raw.githubusercontent.com/deib-polimi/modaclouds-qos-models/master/metamodels/monitoringontology/monitoring_ontology.ttl) to the KB
 
     ```
-    jena-fuseki-1.0.1/s-put http://localhost:3030/modaclouds/kb/data default monitoring_ontology.ttl
+    jena-fuseki-1.0.1/s-put http://KB_IP_ADDRESS:KB_LISTENING_PORT/modaclouds/kb/data default monitoring_ontology.ttl
     ```
 * Launch the Deterministic Data Analyzer
 
