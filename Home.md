@@ -46,6 +46,12 @@
          .
     ```
     You can change the datastore location folder modifying the tdb_location property (currently "modaclouds_kb_ds"). The folder will be automatically created.
+
+* Upload the [ontology](https://raw.githubusercontent.com/deib-polimi/modaclouds-qos-models/master/metamodels/monitoringontology/monitoring_ontology.ttl) to the KB
+
+    ```
+    jena-fuseki-1.0.1/s-put http://localhost:3030/modaclouds/kb/data default monitoring_ontology.ttl
+    ```
 * Launch the Deterministic Data Analyzer
 
     ```
