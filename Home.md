@@ -110,7 +110,7 @@
 * Launch a Data Collector instance on every machine where the application to be monitored is running
 
     ```
-    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0-jar-with-dependencies.jar VM_URI mode
+    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0.3-jar-with-dependencies.jar VM_URI mode
     ```
     where VM_URI should be replaced with the URI of the machine and the mode determines the way to find the configurations. "kb" means to use the knowledge base and "file" means to use the configuration files.
 * Launch the Monitoring Manager
@@ -158,7 +158,7 @@ _to do_
 * Launch a data collector instance on the machine you want to monitor the CPU passing the URI of the machine (it must be the same URI used in the deployment model uploaded to the KB)
 
     ```
-    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0-jar-with-dependencies.jar http://www.modaclouds.eu/rdfs/1.0/monitoring/FrontendVM-1
+    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0.3-jar-with-dependencies.jar http://www.modaclouds.eu/rdfs/1.0/monitoring/FrontendVM-1
     ```
 * Launch the textual observer
     ```
