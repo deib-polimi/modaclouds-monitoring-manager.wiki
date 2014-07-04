@@ -57,23 +57,22 @@
     ```
     java -jar rsp-services-csparql-0.4.4.jar PATH_TO_SETUP_PROPERTIES
     ```
-
     where setup.properties is:
    		
-        ```
-        #RSP Server generic properties (leave empty)
-        rsp_server.static_resources.path=
-        #Rest server properties
-	csparql_server.port=DDA_LISTENING_PORT
-	csparql_server.version=0.4.4
-	csparql_server.host_name=DDA_URL
-	#Csparql Engine properties
-	csparql_engine.enable_timestamp_function=true
-	csparql_engine.send_empty_results=false
-	csparql_engine.activate_inference=false
-	#If inference is activated set the rules file path (or URL). The default reasoner is RDFS. (leave empty)
-	csparql_engine.inference_rule_file=
-	```
+    ```
+    #RSP Server generic properties (leave empty)
+    rsp_server.static_resources.path=
+    #Rest server properties
+    csparql_server.port=DDA_LISTENING_PORT
+    csparql_server.version=0.4.4
+    csparql_server.host_name=DDA_URL
+    #Csparql Engine properties
+    csparql_engine.enable_timestamp_function=true
+    csparql_engine.send_empty_results=false
+    csparql_engine.activate_inference=false
+    #If inference is activated set the rules file path (or URL). The default reasoner is RDFS. (leave empty)
+    csparql_engine.inference_rule_file=
+    ```
     setting the desired DDA_LISTENING_PORT and setting DDA_URL to the same address used by DCs and Monitoring Manager to access the DDA (e.g., if all services are deployed on the same machine http://localhost:DDA_LISTENING_PORT)
 
 * Launch the Matlab Statistical Data Analyzer
