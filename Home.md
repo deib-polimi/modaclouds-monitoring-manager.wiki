@@ -116,7 +116,7 @@
 * Launch the Monitoring Manager
 
     ```
-    java -jar monitoring-manager-1.0.1.jar 
+    java -jar monitoring-manager-1.0.3.jar 
     ```
     having in the same folder the following files
     * kb.properties:
