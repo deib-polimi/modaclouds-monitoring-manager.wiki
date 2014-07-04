@@ -55,96 +55,26 @@
 * Launch the Deterministic Data Analyzer
 
     ```
-    java -jar rsp-services-csparql-0.4.3.jar
+    java -jar rsp-services-csparql-0.4.4.jar PATH_TO_SETUP_PROPERTIES
     ```
-    having in the same folder the following files
-    * logback.xml:
 
-        ```xml
-        <configuration>
-
-			<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
-				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
-					<level>ERROR</level>
-				</filter>
-				<encoder>
-					<pattern>
-						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
-					</pattern>
-				</encoder>
-			</appender>
-			<appender name="FILE_ERROR" class="ch.qos.logback.core.FileAppender">
-				<file>log/csparql_server_error.log</file>
-				<append>true</append>
-				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
-					<level>ERROR</level>
-				</filter>
-				<encoder>
-					<pattern>
-						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
-					</pattern>
-				</encoder>
-			</appender>
-			<appender name="FILE_DEBUG" class="ch.qos.logback.core.FileAppender">
-				<file>log/csparql_server_debug.log</file>
-				<append>true</append>
-				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
-					<level>DEBUG</level>
-				</filter>
-				<encoder>
-					<pattern>
-						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
-					</pattern>
-				</encoder>
-			</appender>
-			<appender name="CSPARQL_ENGINE" class="ch.qos.logback.core.FileAppender">
-				<file>log/csparql_engine_perferomance.log</file>
-				<append>true</append>
-				<filter class="ch.qos.logback.classic.filter.ThresholdFilter">
-					<level>DEBUG</level>
-				</filter>
-				<encoder>
-					<pattern>
-						%d{HH:mm:ss.SSS} [%thread] %-5level %logger - %msg%n
-					</pattern>
-				</encoder>
-			</appender>
-
-			<logger name="eu.larkc.csparql.sparql.jena.JenaEngine">
-				<appender-ref ref="CSPARQL_ENGINE" />
-			</logger>
-	
-			<logger name="org.apache.jena.riot.*" level="OFF" />
-	
-			<logger name="ch.qos.logback.*" level="OFF" />
-
-			<root level="DEBUG">
-				<appender-ref ref="STDOUT" />
-			</root>
-			<root level="ERROR">
-				<appender-ref ref="FILE_ERROR" />
-			</root>
-			<root level="DEBUG">
-				<appender-ref ref="FILE_DEBUG" />
-			</root>
-
-		</configuration>
-    ```
-    * setup.properties:
-
-		```
-		#Rest server properties
-		csparql_server.port=DDA_LISTENING_PORT
-		csparql_server.version=0.4.3
-		csparql_server.host_name=http://www.modaclouds.eu/monitoring
-		#Csparql Engine properties
-		csparql_engine.enable_timestamp_function=true
-		csparql_engine.send_empty_results=false
-		csparql_engine.activate_inference=false
-		#If inference is activated set the rules file path (or URL). The default reasoner is RDFS.
-		#csparql_engine.inference_rule_file=inference_rules_files/transitive.rules
-		```
-        setting the desired DDA_LISTENING_PORT
+    where setup.properties is:
+   		
+        ```
+        #RSP Server generic properties (leave empty)
+        rsp_server.static_resources.path=
+        #Rest server properties
+	csparql_server.port=DDA_LISTENING_PORT
+	csparql_server.version=0.4.4
+	csparql_server.host_name=DDA_URL
+	#Csparql Engine properties
+	csparql_engine.enable_timestamp_function=true
+	csparql_engine.send_empty_results=false
+	csparql_engine.activate_inference=false
+	#If inference is activated set the rules file path (or URL). The default reasoner is RDFS. (leave empty)
+	csparql_engine.inference_rule_file=
+	```
+    setting the desired DDA_LISTENING_PORT and setting DDA_URL to the same address used by DCs and Monitoring Manager to access the DDA (e.g., if all services are deployed on the same machine http://localhost:DDA_LISTENING_PORT)
 
 * Launch the Matlab Statistical Data Analyzer
     * Requirements
