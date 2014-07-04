@@ -110,9 +110,9 @@
 * Launch a Data Collector instance on every machine where the application to be monitored is running
 
     ```
-    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0.3-jar-with-dependencies.jar VM_URI mode
+    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.0.3-jar-with-dependencies.jar VM_URI MODE
     ```
-    where VM_URI should be replaced with the URI of the machine and the mode determines the way to find the configurations. "kb" means to use the knowledge base and "file" means to use the configuration files.
+    where VM_URI should be replaced with the URI of the monitored machine and MODE determines the way to find the configurations. MODE can be either "kb", which means to use the knowledge base from where configurations will be periodically pulled, or "file", which means to use the configuration files.
 * Launch the Monitoring Manager
 
     ```
