@@ -24,7 +24,7 @@ Information about methods provided by the WAR are still missing
 		<monitoredTargets>
 			<monitoredTarget class="VM" id="WinVM"/>
 		</monitoredTargets>
-		<collectedMetric metricName="CpuUtilization">
+		<collectedMetric metricName="CPUUtilization">
 			<parameter name="samplingProbability">1</parameter>
 			<parameter name="samplingTime">10</parameter>
 		</collectedMetric>
