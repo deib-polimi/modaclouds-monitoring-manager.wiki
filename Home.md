@@ -99,9 +99,9 @@
      ```
    
     * Launch
-    ```
-    sudo ./run_main.sh
-    ```
+     ```
+     sudo ./run_main.sh
+     ```
 * Launch the Weka Statistical Data Analyzer
 
     ```
