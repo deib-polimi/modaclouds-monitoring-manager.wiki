@@ -1,4 +1,4 @@
-# BOC Case Study
+# Softeam Case Study
 
 ## Deployment
 
