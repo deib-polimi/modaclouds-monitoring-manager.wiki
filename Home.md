@@ -1,13 +1,25 @@
-# Monitoring Platform
+# Monitoring Platform (draft)
 
 ## Components
-* [Monitoring Manager](https://github.com/deib-polimi/modaclouds-monitoring-manager)
-* Knowledge Base (KB): [Fuseki](http://jena.apache.org/documentation/serving_data/index.html), Apache product
-* [Deterministic Data Analyzer (DDA)](https://github.com/streamreasoning/rsp-services-csparql)
-* [Matlab Statistical Data Analyzer (Matlab-SDA)](https://github.com/imperial-modaclouds/modaclouds-sda)
-* [Weka Statistical Data Analyzer (Weka-SDA)](https://github.com/imperial-modaclouds/modaclouds-sda-weka)
-* [Data Collectors (DC)](https://github.com/imperial-modaclouds/modaclouds-data-collectors)
-* [Application Level DC](https://github.com/deib-polimi/modaclouds-app-level-dc)
+
+### Server side
+* **MODAClouds Monitoring Manager 1.1** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+  * offers a rest interface for interacting with the platform
+  * configures and orchestrate the all platform
+* **Apache Jena Fuseki 1.1.0** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
+  * rdf storage over HTTP
+  * contains deployment model and configuration objects
+* **rsp-services-csparql 0.4.6-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
+  * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), and rdf stream processor over HTTP
+  * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
+* MODAClouds Matlab Statistical Data Analyzer (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
+  * analyzes monitoring data for producing new metrics through statistical aggregations
+* MODAClouds Weka Statistical Data Analyzer (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka)]
+  * analyzes monitoring data for producing new metrics through statistical aggregations
+
+### Client side
+* MODAClouds Data Collector 1.1 [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
+* MODAClouds Application Level DC [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
 * [Textual Observer](https://www.dropbox.com/s/ki48alit56w4igy/jsonObserver-PORT8123.jar)
 * Metrics Explorer (Graphite)
 
