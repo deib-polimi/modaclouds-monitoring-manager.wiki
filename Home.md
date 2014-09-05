@@ -10,7 +10,7 @@
   * rdf storage over HTTP
   * contains deployment model and configuration objects
 * **rsp-services-csparql 0.4.6-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
-  * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), and rdf stream processor over HTTP
+  * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), an rdf stream processor over HTTP
   * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
 * MODAClouds Matlab Statistical Data Analyzer (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
