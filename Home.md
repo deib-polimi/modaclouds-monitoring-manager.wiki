@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.1** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.1.1** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.0** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
@@ -16,6 +16,9 @@
   * analyzes monitoring data for producing new metrics through statistical aggregations
 * **MODAClouds Weka Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
+* **MODAClouds Metrics Explorer** (ongoing integration with new version of the platform)
+  * a tool for rendering monitoring data through a webapp
+  * based on [[Graphite](http://graphite.wikidot.com)]
 
 ### Client side
 * **MODAClouds Data Collector Factory 0.2.1** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
@@ -35,11 +38,44 @@
 * **MODAClouds Metrics ObServer 2.0.1** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
   * java library offering the required rest server and required deserialization for receiving monitoring data as observer
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
-* **Metrics Explorer** (ongoing integration with new version of the platform)
-  * a tool for rendering monitoring data through a webapp
-  * based on [[Graphite](http://graphite.wikidot.com)], the adapter is built implementing the MODAClouds Metrics ObServer 2.0.1
 
 ## Installation instructions
+
+### Server Side
+
+Requirements
+* Java 7 JDK
+* Apache Maven 3+
+* git
+
+Install the **MODAClouds Monitoring Manager 1.1.1 (MM)**:
+```
+git clone https://github.com/deib-polimi/modaclouds-monitoring-manager.git
+cd modaclouds-monitoring-manager
+git checkout tags/v1.1.1
+mvn package assembly:single
+cd ..
+```
+
+Install **Apache Jena Fuseki 1.1.0 (KB)**:
+```
+wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
+tar -xvfz jena-fuseki-1.1.0-distribution.tar.gz
+```
+
+Install **rsp-services-csparql 0.4.6-modaclouds (DDA)**:
+```
+git clone https://github.com/deib-polimi/rsp-services-csparql.git
+cd rsp-services-csparql
+git checkout tags/0.4.6-modaclouds
+mvn package assembly:single
+cd ..
+```
+
+Install **MODAClouds Matlab Statistical Data Analyzer**: todo
+Install **MODAClouds Weka Statistical Data Analyzer**: todo
+Install **MODAClouds Metrics Explorer**: todo
+
 * Launch the Knowledge Base
     ```
     jena-fuseki-1.0.1/fuseki-server --update --port=KB_LISTENING_PORT --config=moda_fuseki_configuration.ttl
