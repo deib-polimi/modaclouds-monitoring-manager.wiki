@@ -73,23 +73,32 @@
 
 ## How to start the platform server
 1. Set the following environment variables
-  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=<KB_IP> (e.g., "127.0.0.1")
-  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=<KB_PORT> (e.g., "3030")
-  * MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=<KB_PATH> (e.g., "/modaclouds/kb")
-  * MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=<DDA_IP> (e.g., "127.0.0.1")
-  * MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=<DDA_PORT> (e.g., "8175")
-  * MODACLOUDS_MONITORING_MANAGER_PORT=<MM_PORT> (e.g., "8170")
-  * MODACLOUDS_MATLAB_SDA_IP=<MATLAB_SDA_IP> (e.g., "127.0.0.1")
-  * MODACLOUDS_MATLAB_SDA_PORT=<MATLAB_SDA_PORT> (e.g., "8176")
-  * MODACLOUDS_WEKA_SDA_IP=<WEKA_SDA_IP> (e.g., "127.0.0.1")
-  * MODACLOUDS_WEKA_SDA_PORT=<WEKA_SDA_PORT> (e.g., "8177")
+  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=\<KB_IP\> (e.g., "127.0.0.1")
+  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=\<KB_PORT\> (e.g., "3030")
+  * MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=\<KB_PATH\> (e.g., "/modaclouds/kb")
+  * MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=\<DDA_IP\> (e.g., "127.0.0.1")
+  * MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=\<DDA_PORT\> (e.g., "8175")
+  * MODACLOUDS_MONITORING_MANAGER_PORT=\<MM_PORT\> (e.g., "8170")
+  * MODACLOUDS_MATLAB_SDA_IP=\<MATLAB_SDA_IP\> (e.g., "127.0.0.1")
+  * MODACLOUDS_MATLAB_SDA_PORT=\<MATLAB_SDA_PORT\> (e.g., "8176")
+  * MODACLOUDS_WEKA_SDA_IP=\<WEKA_SDA_IP\> (e.g., "127.0.0.1")
+  * MODACLOUDS_WEKA_SDA_PORT=\<WEKA_SDA_PORT\> (e.g., "8177")
 2. Launch the KB
 
   ```
+  cd jena-fuseki-1.1.0
   ./fuseki-server --update --port <KB_PORT> --loc <KB_DATASTORE_FOLDER> <KB_PATH>
   ```
 3. Launch the DDA
-4. Launch the MM
+
+  ```
+  java -jar rsp-services-csparql/target/rsp-services-csparql-0.4.6-modaclouds.jar
+  ```
+4. Once the KB and DDA are up (~5 seconds), launch the MM
+
+  ```
+  java -jar modaclouds-monitoring-manager/target/monitoring-manager-1.1.1.jar
+  ```
 5. Launch the Matlab SDA (todo)
 6. Launch the Weka SDA (todo)
 
@@ -97,7 +106,7 @@
 1. Stop the KB, the DDA and the MM
 2. Delete the KB datastore folder
 3. Start the KB and the DDA
-4. Start the MM
+4. Start the MM, once the the KB and DDA are up (~5 seconds)
 
 ## How to launch the MODAClouds Data Collector (todo: move instructions to its repo)
 Whenever a new machine to be monitored is started a data collector should be started on that machine:
