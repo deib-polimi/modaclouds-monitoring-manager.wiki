@@ -71,7 +71,7 @@ Install **MODAClouds Metrics Explorer**: todo
 
 
 
-
+[...]
 
 * Launch the Knowledge Base
     ```
