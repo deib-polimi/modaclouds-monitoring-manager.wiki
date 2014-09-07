@@ -90,9 +90,9 @@ Whenever a new machine to be monitored is started a data collector should be sta
 1. Set the following environment variables
 2. Launch a Data Collector instance on every machine where the application is running
 
-    ```
-    java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.1.jar kb
-    ```
+  ```
+  java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.1.jar kb
+  ```
 
 ## Usage instructions
 
