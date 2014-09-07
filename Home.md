@@ -35,7 +35,7 @@
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
   * java representation of resources used for describing the deployment model
-* **MODAClouds Metrics ObServer 2.0.1** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
+* **MODAClouds Metrics ObServer 3.0** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
   * java library offering the required rest server and required deserialization for receiving monitoring data as observer
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 
@@ -43,28 +43,20 @@
 
 ### Server Side
 
-Requirements
-* Java 7 JDK
-* Apache Maven 3+
-* git
-
-Install the **MODAClouds Monitoring Manager 1.1.1 (MM)**:
-Instructions at this [link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
-
-Install **Apache Jena Fuseki 1.1.0 (KB)**:
-```
-wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
-tar -xvf jena-fuseki-1.1.0-distribution.tar.gz
-```
-
-Install **rsp-services-csparql 0.4.6-modaclouds (DDA)**:
-Instructions at this [link](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
-
-Install **MODAClouds Matlab Statistical Data Analyzer**: todo
-
-Install **MODAClouds Weka Statistical Data Analyzer**: todo
-
-Install **MODAClouds Metrics Explorer**: todo
+* Requirements:
+  * Java 7 JDK
+  * Apache Maven 3+
+  * git
+* Install the MODAClouds Monitoring Manager 1.1.1 (MM): instructions at this [link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
+* Install Apache Jena Fuseki 1.1.0 (KB):
+  ```
+  wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
+  tar -xvf jena-fuseki-1.1.0-distribution.tar.gz
+  ```
+* Install rsp-services-csparql 0.4.6-modaclouds (DDA): instructions at this [link](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
+* Install MODAClouds Matlab Statistical Data Analyzer: todo
+* Install MODAClouds Weka Statistical Data Analyzer: todo
+* Install MODAClouds Metrics Explorer: todo
 
 ### Client Side
 
