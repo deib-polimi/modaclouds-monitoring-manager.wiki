@@ -21,7 +21,7 @@
   * based on [[Graphite](http://graphite.wikidot.com)]
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.2.1** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.2.2** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
@@ -42,25 +42,32 @@
 ## Installation instructions
 
 ### Server Side
-
-* Requirements:
-  * Java 7 JDK
-  * Apache Maven 3+
-  * git
-* Install the MODAClouds Monitoring Manager 1.1.1 (MM): instructions at this [link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
+* Install the MODAClouds Monitoring Manager 1.1.1 (MM): instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
 * Install Apache Jena Fuseki 1.1.0 (KB):
+
   ```
   wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
   tar -xvf jena-fuseki-1.1.0-distribution.tar.gz
   ```
-* Install rsp-services-csparql 0.4.6-modaclouds (DDA): instructions at this [link](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
+* Install rsp-services-csparql 0.4.6-modaclouds (DDA): instructions [here](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
 * Install MODAClouds Matlab Statistical Data Analyzer: todo
 * Install MODAClouds Weka Statistical Data Analyzer: todo
 * Install MODAClouds Metrics Explorer: todo
 
 ### Client Side
-
-
+* Install MODAClouds Data Collector Factory 0.2.1 (todo: move instruction to its repo)
+  * Requirements:
+    * Java 7 JDK
+    * Apache Maven 3+
+    * git
+  
+  ```
+  git clone https://github.com/deib-polimi/modaclouds-data-collectors.git
+  cd modaclouds-data-collectors
+  git checkout tags/v1.1.1
+  mvn package assembly:single
+  cd ..
+  ```
 
 
 [...]
