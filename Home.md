@@ -120,7 +120,13 @@
 ## Usage
 
 ### How to keep the deployment model updated
+In order for the platform to work, the Monitoring Platform must be aware of the deployment model, which must be kept updated with the real system.
+For this purpose a REST API was implemented and available at the following endpoint:
 
+  ```
+  http://<MM_IP>:<MM_PORT>
+  ```
+Documentation is available at [this link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/api.md#model).
 ### How to install a rule
 
 ### How to register an observer
