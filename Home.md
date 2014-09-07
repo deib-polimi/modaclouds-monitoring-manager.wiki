@@ -33,7 +33,11 @@
   * serialization and deserialization of QoS Constraints and Monitoring Rules
   * java representation of resources used for describing the deployment model
 * **MODAClouds Metrics ObServer 2.0.1** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
+  * java library offering the required rest server and required deserialization for receiving monitoring data as observer
+  * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 * **Metrics Explorer** (ongoing integration with new version of the platform)
+  * a tool for rendering monitoring data through a webapp
+  * based on [[Graphite](http://graphite.wikidot.com)], the adapter is built implementing the MODAClouds Metrics ObServer 2.0.1
 
 ## Installation instructions
 * Launch the Knowledge Base
