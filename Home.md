@@ -39,7 +39,7 @@
   * java library offering the required rest server and required deserialization for receiving monitoring data as observer
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 
-## Installation instructions
+## Installation
 
 ### Server Side
 * Install the MODAClouds Monitoring Manager 1.1.1 (MM): instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
@@ -73,7 +73,21 @@
 
 ## How to start the platform server
 1. Set the following environment variables
+  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=<KB_IP> (e.g., "127.0.0.1")
+  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=<KB_PORT> (e.g., "3030")
+  * MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=<KB_PATH> (e.g., "/modaclouds/kb")
+  * MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=<DDA_IP> (e.g., "127.0.0.1")
+  * MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=<DDA_PORT> (e.g., "8175")
+  * MODACLOUDS_MONITORING_MANAGER_PORT=<MM_PORT> (e.g., "8170")
+  * MODACLOUDS_MATLAB_SDA_IP=<MATLAB_SDA_IP> (e.g., "127.0.0.1")
+  * MODACLOUDS_MATLAB_SDA_PORT=<MATLAB_SDA_PORT> (e.g., "8176")
+  * MODACLOUDS_WEKA_SDA_IP=<WEKA_SDA_IP> (e.g., "127.0.0.1")
+  * MODACLOUDS_WEKA_SDA_PORT=<WEKA_SDA_PORT> (e.g., "8177")
 2. Launch the KB
+
+  ```
+  ./fuseki-server --update --port <KB_PORT> --loc <KB_DATASTORE_FOLDER> <KB_PATH>
+  ```
 3. Launch the DDA
 4. Launch the MM
 5. Launch the Matlab SDA (todo)
@@ -94,7 +108,7 @@ Whenever a new machine to be monitored is started a data collector should be sta
   java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.1.jar kb
   ```
 
-## Usage instructions
+## Usage
 
 ### How to keep the deployment model updated
 
