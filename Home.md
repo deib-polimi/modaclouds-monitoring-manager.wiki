@@ -49,32 +49,29 @@ Requirements
 * git
 
 Install the **MODAClouds Monitoring Manager 1.1.1 (MM)**:
-```
-git clone https://github.com/deib-polimi/modaclouds-monitoring-manager.git
-cd modaclouds-monitoring-manager
-git checkout tags/v1.1.1
-mvn package assembly:single
-cd ..
-```
+Instructions at this [link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
 
 Install **Apache Jena Fuseki 1.1.0 (KB)**:
 ```
 wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
-tar -xvfz jena-fuseki-1.1.0-distribution.tar.gz
+tar -xvf jena-fuseki-1.1.0-distribution.tar.gz
 ```
 
 Install **rsp-services-csparql 0.4.6-modaclouds (DDA)**:
-```
-git clone https://github.com/deib-polimi/rsp-services-csparql.git
-cd rsp-services-csparql
-git checkout tags/0.4.6-modaclouds
-mvn package assembly:single
-cd ..
-```
+Instructions at this [link](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
 
 Install **MODAClouds Matlab Statistical Data Analyzer**: todo
+
 Install **MODAClouds Weka Statistical Data Analyzer**: todo
+
 Install **MODAClouds Metrics Explorer**: todo
+
+### Client Side
+
+
+
+
+
 
 * Launch the Knowledge Base
     ```
