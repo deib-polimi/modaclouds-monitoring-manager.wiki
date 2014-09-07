@@ -55,34 +55,36 @@
 * Install MODAClouds Metrics Explorer: todo
 
 ### Client Side
-* Install MODAClouds Data Collector 1.1 (todo: move instruction to its repo)
+* Install MODAClouds Data Collector 1.1 (todo: move installation instructions to its repo)
   * Requirements:
     * Java 7 JDK
     * Apache Maven 3+
     * git
-    * Collectl 3.6.7 (http://collectl.sourceforge.net/)
-    * Sigar 1.6.4 (http://sourceforge.net/projects/sigar/)
-  
-  ```
-  git clone https://github.com/deib-polimi/modaclouds-data-collectors.git
-  cd modaclouds-data-collectors
-  git checkout tags/v1.1
-  mvn package assembly:single
-  cd ..
-  ```
+  * Download and install [Collectl 3.6.7](http://collectl.sourceforge.net/)
+  * Download and unzip [Sigar 1.6.4](http://sourceforge.net/projects/sigar/)
+  * Install the data collector:
+
+    ```
+    git clone https://github.com/deib-polimi/modaclouds-data-collectors.git
+    cd modaclouds-data-collectors
+    git checkout tags/v1.1
+    mvn package assembly:single
+    cd ..
+    ```
+  * Set the following environment variables:
+
+    ```
+    MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=<KB_IP> (e.g., "127.0.0.1")
+    MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=<KB_PORT> (e.g., "3030") 
+    MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=<KB_PATH> (e.g., "/modaclouds/kb")
+    MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=<DDA_IP> (e.g., "127.0.0.1")
+    MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=<DDA_PORT> (e.g., "8175")
+    MODACLOUDS_KNOWLEDGEBASE_SYNC_PERIOD=<SYNC_PERIOD> (in seconds, e.g., "10")
+    MODACLOUDS_MONITORED_APP_ID=<APP_ID> (e.g., "mic1")
+    MODACLOUDS_MONITORED_VM_ID=<VM_ID> (e.g., "frontend1")
+    ```
 
 ## How to start the platform server
-1. Set the following environment variables
-  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=\<KB_IP\> (e.g., "127.0.0.1")
-  * MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=\<KB_PORT\> (e.g., "3030")
-  * MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=\<KB_PATH\> (e.g., "/modaclouds/kb")
-  * MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=\<DDA_IP\> (e.g., "127.0.0.1")
-  * MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=\<DDA_PORT\> (e.g., "8175")
-  * MODACLOUDS_MONITORING_MANAGER_PORT=\<MM_PORT\> (e.g., "8170")
-  * MODACLOUDS_MATLAB_SDA_IP=\<MATLAB_SDA_IP\> (e.g., "127.0.0.1")
-  * MODACLOUDS_MATLAB_SDA_PORT=\<MATLAB_SDA_PORT\> (e.g., "8176")
-  * MODACLOUDS_WEKA_SDA_IP=\<WEKA_SDA_IP\> (e.g., "127.0.0.1")
-  * MODACLOUDS_WEKA_SDA_PORT=\<WEKA_SDA_PORT\> (e.g., "8177")
 2. Launch the KB
 
   ```
@@ -108,10 +110,8 @@
 3. Start the KB and the DDA
 4. Start the MM, once the the KB and DDA are up (~5 seconds)
 
-## How to launch the MODAClouds Data Collector (todo: move instructions to its repo)
-Whenever a new machine to be monitored is started a data collector should be started on that machine:
-1. Set the following environment variables
-2. Launch a Data Collector instance on every machine where the application is running
+## How to launch the MODAClouds Data Collector
+(todo: move instructions to its repo) Whenever a new machine to be monitored is started a data collector should be started on that machine:
 
   ```
   java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.1.jar kb
