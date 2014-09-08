@@ -163,4 +163,4 @@ An observer can be registered through the REST API available at the following en
   ```
   http://<MM_IP>:<MM_PORT>
   ```
-API documentation is available at [this link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/api.md#model).
+API documentation is available at [this link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/api.md#metrics).
