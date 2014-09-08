@@ -2,15 +2,66 @@
 
 ## Deployment
 
-After launching the KB and uploading the ontology, upload your system deployment model using the following REST query:
+After launching the platform upload the following deployment model as described in the [doc](https://github.com/deib-polimi/modaclouds-monitoring-manager/wiki#how-to-keep-the-deployment-model-updated).
 
+``` json
+{
+  "cloudProviders": [
+    {
+      "id": "Amazon"
+    }
+  ],
+  "vMs": [
+    {
+      "numberOfCPUs": 2,
+      "cloudProvider": "Amazon",
+      "type": "AdministrationServer",
+      "id": "AdministrationServer1"
+    },
+    {
+      "numberOfCPUs": 2,
+      "cloudProvider": "Amazon",
+      "type": "MainAgent",
+      "id": "MainAgent2"
+    },
+    {
+      "numberOfCPUs": 2,
+      "cloudProvider": "Amazon",
+      "type": "MainAgent",
+      "id": "MainAgent1"
+    }
+  ],
+  "internalComponents": [
+    {
+      "requiredComponents": [
+        "MainAgent2"
+      ],
+      "providedMethods": [],
+      "type": "AgentApp",
+      "id": "agentApp2"
+    },
+    {
+      "requiredComponents": [
+        "agentApp2",
+        "agentApp1",
+        "AdministrationServer1"
+      ],
+      "providedMethods": [],
+      "type": "ServerApp",
+      "id": "ServerApp1"
+    },
+    {
+      "requiredComponents": [
+        "MainAgent1"
+      ],
+      "providedMethods": [],
+      "type": "AgentApp",
+      "id": "agentApp1"
+    }
+  ]
+}
 ```
-Method: POST
-Path: /modaclouds/kb/update
-Body content type: application/sparql-update
-Body content: PREFIX mo:<http://www.modaclouds.eu/rdfs/1.0/monitoring/> INSERT DATA { mo:ServerApp1 a mo:InternalComponent . mo:ServerApp1 mo:id "ServerApp" . mo:ServerApp1 mo:requiredComponent mo:AgentApp0 . mo:AgentApp0 a mo:InternalComponent . mo:AgentApp0 mo:id "AgentApp" . mo:AgentApp0 mo:requiredComponent mo:MainAgent0 . mo:MainAgent0 a mo:VM . mo:MainAgent0 mo:id "MainAgent" . mo:MainAgent0 mo:cloudProvider "Amazon" . mo:MainAgent0 mo:numberOfCpus "0" . mo:MainAgent0 mo:started "false" . mo:AgentApp0 mo:started "false" . mo:ServerApp1 mo:requiredComponent mo:AdministrationServer1 . mo:AdministrationServer1 a mo:VM . mo:AdministrationServer1 mo:id "AdministrationServer" . mo:AdministrationServer1 mo:cloudProvider "Amazon" . mo:AdministrationServer1 mo:numberOfCpus "0" . mo:AdministrationServer1 mo:started "false" . mo:ServerApp1 mo:requiredComponent mo:AgentApp1 . mo:AgentApp1 a mo:InternalComponent . mo:AgentApp1 mo:id "AgentApp" . mo:AgentApp1 mo:requiredComponent mo:MainAgent1 . mo:MainAgent1 a mo:VM . mo:MainAgent1 mo:id "MainAgent" . mo:MainAgent1 mo:cloudProvider "Amazon" . mo:MainAgent1 mo:numberOfCpus "0" . mo:MainAgent1 mo:started "false" . mo:AgentApp1 mo:started "false" . mo:ServerApp1 mo:started "false" .  }
-```
-(The query was generated using [knowledge-base-api](https://github.com/deib-polimi/modaclouds-knowledge-base-api). See classes it.polimi.modaclouds.monitoring.kb.examples.UploadDeploymentModel and it.polimi.modaclouds.monitoring.kb.examples.SofteamDeployment)
+The model was generated using class [it.polimi.modaclouds.monitoring.deployment_examples.SofteamDeployment](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/src/main/java/it/polimi/modaclouds/monitoring/deployment_examples/SofteamDeployment.java).
 
 ## Monitoring rules
 
