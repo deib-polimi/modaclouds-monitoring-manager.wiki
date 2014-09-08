@@ -158,3 +158,9 @@ The list of currently supported actions are available at [this link](https://git
 ### How to register an observer
 
 A metric which is created by means of the OutputMetric action can be observed by any component implementing the Metrics ObServer interface.
+An observer can be registered through the REST API available at the following endpoint:
+
+  ```
+  http://<MM_IP>:<MM_PORT>
+  ```
+API documentation is available at [this link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/api.md#model).
