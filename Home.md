@@ -141,8 +141,10 @@ API documentation is available at [this link](https://github.com/deib-polimi/mod
 
 Documentation about monitoring rules is available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/doc/user-manual.md#what-is-a-monitoring-rule).
 
-#### metric names
-#### aggregate functions
-#### actions
+#### Available Metrics
+
+Monitoring rules work with any data collector which is developed by means of the Data Collector Factory library. Every data collector should provide an xml file containing the list of metrics implemented and the list of parameters required by each metric. This list will be used both for documentation, so that users know how to write monitoring rules, and for the validation performed by the monitoring manager (the list is currently hardcoded, however it will be soon possible to update it at runtime).
+
+The metrics schema is available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/metamodels/commons/metrics_schema.xsd). The current default list of metrics is available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/src/main/resources/monitoring_metrics.xml).
 
 ### How to register an observer
