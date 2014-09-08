@@ -1,4 +1,4 @@
-# Monitoring Platform - Current Release (draft - ongoing update...)
+# Monitoring Platform - Current Release
 
 ## Components
 
@@ -147,4 +147,14 @@ Monitoring rules work with any data collector which is developed by means of the
 
 The metrics schema is available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/metamodels/commons/metrics_schema.xsd). The current default list of metrics is available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/src/main/resources/monitoring_metrics.xml).
 
+#### Available Aggregate Functions
+
+The list of currently supported aggregate functions are available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/src/main/resources/monitoring_aggregate_functions.xml). If the platform is started with the DDA only (no SDAs), only aggregate functions computed by the DDA will work.
+
+#### Available Actions
+
+The list of currently supported actions are available at [this link](https://github.com/deib-polimi/modaclouds-qos-models/blob/master/src/main/resources/monitoring_actions.xml). Coming soon: RestCall, Enable / Disable Rule, Plot.
+
 ### How to register an observer
+
+A metric which is created by means of the OutputMetric action can be observed by any component implementing the Metrics ObServer interface.
