@@ -16,7 +16,7 @@
   * analyzes monitoring data for producing new metrics through statistical aggregations
 * **MODAClouds Weka Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
-* **MODAClouds Metrics Explorer** (ongoing integration with new version of the platform)
+* **MODAClouds Metrics Explorer** [[repo](https://bitbucket.org/vmunteanu/modaclouds-metric-explorer)]
   * a tool for rendering monitoring data through a webapp
   * based on [[Graphite](http://graphite.wikidot.com)]
 
@@ -52,7 +52,7 @@
 * Install rsp-services-csparql 0.4.6-modaclouds (DDA): instructions [here](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
 * Install MODAClouds Matlab Statistical Data Analyzer: todo
 * Install MODAClouds Weka Statistical Data Analyzer: todo
-* Install MODAClouds Metrics Explorer: todo
+* Install MODAClouds Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
 ### Client Side
 * Install MODAClouds Data Collector 1.1 (todo: move installation instructions to its repo)
@@ -85,24 +85,25 @@
     ```
 
 ## How to start the platform server
-2. Launch the KB
+1. Launch the KB
 
   ```
   cd jena-fuseki-1.1.0
   ./fuseki-server --update --port <KB_PORT> --loc <KB_DATASTORE_FOLDER> <KB_PATH>
   ```
-3. Launch the DDA
+2. Launch the DDA
 
   ```
   java -jar rsp-services-csparql/target/rsp-services-csparql-0.4.6-modaclouds.jar
   ```
-4. Once the KB and DDA are up (~5 seconds), launch the MM
+3. Once the KB and DDA are up (~5 seconds), launch the MM
 
   ```
   java -jar modaclouds-monitoring-manager/target/monitoring-manager-1.1.1.jar
   ```
-5. Launch the Matlab SDA (todo)
-6. Launch the Weka SDA (todo)
+4. Launch the Matlab SDA (todo)
+5. Launch the Weka SDA (todo)
+6. Launch the Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
 ## How to restart the platform to a clean state
 1. Stop the KB, the DDA and the MM
