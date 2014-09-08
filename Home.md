@@ -117,6 +117,7 @@
   ```
   java -Djava.library.path=hyperic-sigar-1.6.4/sigar-bin/lib/ -jar data-collector-1.1.jar kb
   ```
+Environment variables MODACLOUDS_MONITORED_APP_ID and MODACLOUDS_MONITORED_VM_ID should be set coherently with the deployment model.
 
 ## Usage
 
