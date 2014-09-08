@@ -131,7 +131,7 @@ For this purpose a REST API was implemented and available at the following endpo
 API documentation is available at [this link](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/api.md#model).
 
 ### How to install a rule
-Monitoring rules are "recipes" that describe what and how the monitoring platform should monitor, how monitoring data should be aggregated. The user can also specify actions to be performed and conditions under which actions should be performed.
+Monitoring rules are "recipes" that describe what and how the monitoring platform should monitor and how monitoring data should be aggregated. The user can also specify actions to be performed and conditions under which actions should be performed.
 
 A monitoring rule can be installed through the REST API available at the following endpoint:
 
