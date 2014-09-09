@@ -87,7 +87,7 @@ The model was generated using class [it.polimi.modaclouds.monitoring.deployment_
 <monitoringRules xmlns="http://www.modaclouds.eu/xsd/1.0/monitoring_rules_schema">
 	<monitoringRule timeWindow="60" timeStep="60" id="cpuRule">
 		<monitoredTargets>
-			<monitoredTarget class="VM" id="WinVM"/>
+			<monitoredTarget class="VM" type="WinVM"/>
 		</monitoredTargets>
 		<collectedMetric metricName="CPUUtilization">
 			<parameter name="samplingProbability">1</parameter>
