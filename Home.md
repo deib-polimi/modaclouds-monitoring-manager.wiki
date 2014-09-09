@@ -1,15 +1,15 @@
-# Monitoring Platform - Current Release
+# Monitoring Platform
 
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.1.1** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.1.2** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.0** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
   * rdf storage over HTTP
   * contains deployment model and configuration objects
-* **rsp-services-csparql 0.4.6-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
+* **rsp-services-csparql 0.4.6.1-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
   * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), an rdf stream processor over HTTP
   * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
 * **MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
@@ -30,7 +30,7 @@
   * implements the Data Collector Factory 0.2.1 library
 * **MODAClouds Application Level DC** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
-* **MODAClouds QoS and Monitoring Data Models 2.1.3** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
+* **MODAClouds QoS and Monitoring Data Models 2.1.4** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
@@ -42,14 +42,14 @@
 ## Installation
 
 ### Server Side
-* Install the MODAClouds Monitoring Manager 1.1.1 (MM): instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
+* Install the MODAClouds Monitoring Manager 1.1.2 (MM): instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
 * Install Apache Jena Fuseki 1.1.0 (KB):
 
   ```
   wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
   tar -xvf jena-fuseki-1.1.0-distribution.tar.gz
   ```
-* Install rsp-services-csparql 0.4.6-modaclouds (DDA): instructions [here](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
+* Install rsp-services-csparql 0.4.6.1-modaclouds (DDA): instructions [here](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
 * Install MODAClouds Matlab Statistical Data Analyzer: todo
 * Install MODAClouds Weka Statistical Data Analyzer: todo
 * Install MODAClouds Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
@@ -94,7 +94,7 @@
 2. Launch the DDA
 
   ```
-  java -jar rsp-services-csparql/target/rsp-services-csparql-0.4.6-modaclouds.jar
+  java -jar rsp-services-csparql/target/rsp-services-csparql-0.4.6-modaclouds.jar <DDA_PORT>
   ```
 3. Once the KB and DDA are up (~5 seconds), launch the MM
 
