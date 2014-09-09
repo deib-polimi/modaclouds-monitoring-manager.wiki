@@ -69,7 +69,7 @@ The model was generated using class [it.polimi.modaclouds.monitoring.deployment_
 <monitoringRules xmlns="http://www.modaclouds.eu/xsd/1.0/monitoring_rules_schema">
     <monitoringRule timeWindow="60" timeStep="60" id="cpuRule">
         <monitoredTargets>
-            <monitoredTarget class="VM" id="AdministrationServer"/>
+            <monitoredTarget class="VM" type="AdministrationServer"/>
         </monitoredTargets>
         <collectedMetric metricName="CPUUtilization">
             <parameter name="samplingTime">10</parameter>
