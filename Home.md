@@ -28,7 +28,7 @@
 * **MODAClouds Data Collector 1.1** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
   * implements the Data Collector Factory 0.2.1 library
-* **MODAClouds Application Level DC** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.3.3** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
 * **MODAClouds QoS and Monitoring Data Models 2.1.4** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
