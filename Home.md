@@ -25,7 +25,7 @@
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
-* **MODAClouds Data Collector 1.1** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
+* **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
   * implements the Data Collector Factory 0.2.1 library
 * **MODAClouds Application Level DC 0.3.4** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
