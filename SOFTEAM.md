@@ -42,8 +42,6 @@ After launching the platform upload the following deployment model as described 
     },
     {
       "requiredComponents": [
-        "agentApp2",
-        "agentApp1",
         "AdministrationServer1"
       ],
       "providedMethods": [],
