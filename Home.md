@@ -88,22 +88,20 @@
 1. Launch the KB
 
   ```
-  cd jena-fuseki-1.1.0
+  cd jena-fuseki-[version]
   ./fuseki-server --update --port <KB_PORT> --loc <KB_DATASTORE_FOLDER> <KB_PATH>
   ```
 2. Launch the DDA
 
   ```
-  java -jar rsp-services-csparql/target/rsp-services-csparql-0.4.6-modaclouds.jar <DDA_PORT>
+  java -jar rsp-services-csparql/target/rsp-services-csparql-[version].jar <DDA_PORT>
   ```
 3. Once the KB and DDA are up (~5 seconds), launch the MM
 
   ```
-  java -jar modaclouds-monitoring-manager/target/monitoring-manager-1.1.1.jar
+  java -jar modaclouds-monitoring-manager/target/monitoring-manager-[version].jar
   ```
-4. Launch the Matlab SDA (todo)
-5. Launch the Weka SDA (todo)
-6. Launch the Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
+4. Launch the Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
 ## How to restart the platform to a clean state
 1. Stop the KB, the DDA and the MM
