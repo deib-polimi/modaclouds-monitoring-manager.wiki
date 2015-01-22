@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.2** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.3** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.0** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
@@ -21,21 +21,21 @@
   * based on [[Graphite](http://graphite.wikidot.com)]
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.2.2** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.3** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
 * **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
   * implements the Data Collector Factory 0.2.1 library
-* **MODAClouds Application Level DC 0.3.4** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.4** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
-* **MODAClouds QoS and Monitoring Data Models 2.1.4** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
+* **MODAClouds QoS and Monitoring Data Models 2.2** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
   * java representation of resources used for describing the deployment model
-* **MODAClouds Metrics ObServer 3.0** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
+* **MODAClouds Metrics ObServer 3.0.1** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
   * java library offering the required rest server and required deserialization for receiving monitoring data as observer
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 
@@ -43,7 +43,7 @@
 
 ### Server Side
 * Install the MODAClouds Monitoring Manager (MM): instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
-* Install Apache Jena Fuseki 1.1.0 (KB):
+* Install Apache Jena Fuseki (KB):
 
   ```
   wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
@@ -55,7 +55,7 @@
 * Install MODAClouds Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
 ### Client Side
-* Install MODAClouds Data Collector 1.1 (todo: move installation instructions to its repo)
+* Install MODAClouds Data Collector (todo: move installation instructions to its repo)
   * Requirements:
     * Java 7 JDK
     * Apache Maven 3+
