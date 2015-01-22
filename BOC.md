@@ -96,7 +96,9 @@ The model was generated using class [it.polimi.modaclouds.monitoring.deployment_
 		<metricAggregation aggregateFunction="Average" groupingClass="VM"/>
 		<actions>
 			<action name="OutputMetric">
-				<parameter name="name">WinVMCPUUtilization</parameter>
+				<parameter name="resourceId">ID</parameter>
+				<parameter name="metric">WinVMCPUUtilization</parameter>
+				<parameter name="value">METRIC</parameter>
 			</action>
 		</actions>
 	</monitoringRule>
