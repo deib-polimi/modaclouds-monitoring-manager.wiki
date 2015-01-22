@@ -76,7 +76,7 @@ The model was generated using class [it.polimi.modaclouds.monitoring.deployment_
         <actions>
             <action name="OutputMetric">
                 <parameter name="resourceId">ID</parameter>
-                <parameter name="metric"> AdministrationServerCPUUtilization </parameter>
+                <parameter name="metric">AdministrationServerCPUUtilization</parameter>
                 <parameter name="value">METRIC</parameter>
             </action>
         </actions>
