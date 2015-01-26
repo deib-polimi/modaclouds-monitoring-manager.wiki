@@ -21,14 +21,14 @@
   * based on [[Graphite](http://graphite.wikidot.com)]
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.3** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.3.1** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
 * **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
   * implements the Data Collector Factory 0.2.1 library
-* **MODAClouds Application Level DC 0.4** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.4.1** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
 * **MODAClouds QoS and Monitoring Data Models 2.2** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
