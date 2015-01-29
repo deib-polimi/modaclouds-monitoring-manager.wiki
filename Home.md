@@ -6,10 +6,10 @@
 * **MODAClouds Monitoring Manager 1.3** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
-* **Apache Jena Fuseki 1.1.0** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
+* **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
   * rdf storage over HTTP
   * contains deployment model and configuration objects
-* **rsp-services-csparql 0.4.6.1-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
+* **rsp-services-csparql 0.4.6.2-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
   * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), an rdf stream processor over HTTP
   * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
 * **MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
@@ -39,51 +39,6 @@
   * java library offering the required rest server and required deserialization for receiving monitoring data as observer
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 
-## Installation
-
-### Server Side
-* Install the MODAClouds Monitoring Manager (MM): instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#installation).
-* Install Apache Jena Fuseki (KB):
-
-  ```
-  wget http://apache.panu.it//jena/binaries/jena-fuseki-1.1.0-distribution.tar.gz
-  tar -xvf jena-fuseki-1.1.0-distribution.tar.gz
-  ```
-* Install rsp-services-csparql (DDA): instructions [here](https://github.com/deib-polimi/rsp-services-csparql/blob/master/README.md#installation).
-* Install MODAClouds Matlab Statistical Data Analyzer: todo
-* Install MODAClouds Weka Statistical Data Analyzer: todo
-* Install MODAClouds Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
-
-### Client Side
-* Install MODAClouds Data Collector (todo: move installation instructions to its repo)
-  * Requirements:
-    * Java 7 JDK
-    * Apache Maven 3+
-    * git
-  * Download and install [Collectl 3.6.7](http://collectl.sourceforge.net/)
-  * Download and unzip [Sigar 1.6.4](http://sourceforge.net/projects/sigar/)
-  * Install the data collector:
-
-    ```
-    git clone https://github.com/deib-polimi/modaclouds-data-collectors.git
-    cd modaclouds-data-collectors
-    git checkout tags/v1.1
-    mvn package assembly:single
-    cd ..
-    ```
-  * Set the following environment variables:
-
-    ```
-    MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=<KB_IP> (e.g., "127.0.0.1")
-    MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=<KB_PORT> (e.g., "3030") 
-    MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=<KB_PATH> (e.g., "/modaclouds/kb")
-    MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=<DDA_IP> (e.g., "127.0.0.1")
-    MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=<DDA_PORT> (e.g., "8175")
-    MODACLOUDS_KNOWLEDGEBASE_SYNC_PERIOD=<SYNC_PERIOD> (in seconds, e.g., "10")
-    MODACLOUDS_MONITORED_APP_ID=<APP_ID> (e.g., "mic1")
-    MODACLOUDS_MONITORED_VM_ID=<VM_ID> (e.g., "frontend1")
-    ```
-
 ## How to start the platform server
 1. Launch the KB
 
@@ -94,7 +49,7 @@
 2. Launch the DDA
 
   ```
-  java -jar rsp-services-csparql/target/rsp-services-csparql-[version].jar <DDA_PORT>
+  ./rsp-services-csparql [<DDA_PORT>]
   ```
 3. Once the KB and DDA are up (~5 seconds), launch the MM
 
