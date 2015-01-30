@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.3** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.3.1** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
@@ -54,7 +54,17 @@
 3. Once the KB and DDA are up (~5 seconds), launch the MM
 
   ```
-  java -jar modaclouds-monitoring-manager/target/monitoring-manager-[version].jar
+  EXPORT MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_IP=<KB_IP> \ # e.g., "127.0.0.1"
+	MODACLOUDS_KNOWLEDGEBASE_ENDPOINT_PORT=<KB_PORT> \ # e.g., "3030"
+	MODACLOUDS_KNOWLEDGEBASE_DATASET_PATH=<KB_PATH> \ # e.g., "/modaclouds/kb"
+	MODACLOUDS_MONITORING_DDA_ENDPOINT_IP=<DDA_IP> \ # e.g., "127.0.0.1"
+	MODACLOUDS_MONITORING_DDA_ENDPOINT_PORT=<DDA_PORT> \ # e.g., "8175"
+	MODACLOUDS_MONITORING_MANAGER_PORT=<MM_PORT> \ # e.g., "8170"
+	MODACLOUDS_MATLAB_SDA_IP=<MATLAB_SDA_IP> \ # e.g., "127.0.0.1"
+	MODACLOUDS_MATLAB_SDA_PORT=<MATLAB_SDA_PORT> \ # e.g., "8176"
+	MODACLOUDS_WEKA_SDA_IP=<WEKA_SDA_IP> \ # e.g., "127.0.0.1"
+	MODACLOUDS_WEKA_SDA_PORT=<WEKA_SDA_PORT> # e.g., "8177"
+  ./monitoring-manager
   ```
 4. Launch the Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
