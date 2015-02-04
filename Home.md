@@ -43,7 +43,6 @@
 1. Launch the KB
 
   ```
-  cd jena-fuseki-[version]
   ./fuseki-server --update --port <KB_PORT> --loc <KB_DATASTORE_FOLDER> <KB_PATH>
   ```
 2. Launch the DDA
