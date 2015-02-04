@@ -49,8 +49,10 @@
 2. Launch the DDA
 
   ```
-  ./rsp-services-csparql [<DDA_PORT>]
+  ./rsp-services-csparql
   ```
+  see the [User Manual](https://github.com/deib-polimi/rsp-services-csparql#usage) for additional configuration details.
+
 3. Once the KB and DDA are up, launch the MM
 
   ```
