@@ -58,7 +58,7 @@
   ```
   ./monitoring-manager
   ```
-  see the [User Manual](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#usage) for additional configuration details.
+  see the [User Manual](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#user-manual) for additional configuration details.
 
 4. Launch the Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
