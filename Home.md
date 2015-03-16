@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.3.4** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.4** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
@@ -21,16 +21,15 @@
   * based on [[Graphite](http://graphite.wikidot.com)]
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.3.1** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.3.2** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
 * **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
-  * implements the Data Collector Factory 0.2.1 library
-* **MODAClouds Application Level DC 0.5.2** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.6.1** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
-* **MODAClouds QoS Models 2.2.1** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
+* **MODAClouds QoS Models 2.3** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
