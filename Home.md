@@ -18,7 +18,7 @@
   * analyzes monitoring data for producing new metrics through statistical aggregations
 * **MODAClouds Metrics Explorer** [[download](https://bitbucket.org/vmunteanu/modaclouds-metric-explorer)]
   * a tool for rendering monitoring data through a webapp
-  * based on [[Graphite](http://graphite.wikidot.com)]
+  * based on [Graphite](http://graphite.wikidot.com)
 
 ### Client side
 * **MODAClouds Data Collector Factory 0.3.2** [[download](https://github.com/deib-polimi/modaclouds-data-collector-factory/releases)]
