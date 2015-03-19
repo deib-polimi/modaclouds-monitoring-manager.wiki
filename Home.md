@@ -3,38 +3,38 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.4** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.4** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager/releases)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[web page](http://jena.apache.org/documentation/serving_data/index.html)]
   * rdf storage over HTTP
   * contains deployment model and configuration objects
-* **rsp-services-csparql 0.4.6.2-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
+* **rsp-services-csparql 0.4.6.2-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql/releases)]
   * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), an rdf stream processor over HTTP
   * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
-* **MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
+* **MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda/releases)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
-* **MODAClouds Weka Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka)]
+* **MODAClouds Weka Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka/releases)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
 * **MODAClouds Metrics Explorer** [[repo](https://bitbucket.org/vmunteanu/modaclouds-metric-explorer)]
   * a tool for rendering monitoring data through a webapp
   * based on [[Graphite](http://graphite.wikidot.com)]
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.3.2** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.3.2** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory/releases)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
-* **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
+* **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors/releases)]
   * standalone application for data collection of several infrastructure level metrics
-* **MODAClouds Application Level DC 0.6.1** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.6.1** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc/releases)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
-* **MODAClouds QoS Models 2.3** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
+* **MODAClouds QoS Models 2.3** [[repo](https://github.com/deib-polimi/modaclouds-qos-models/releases)]
   * java library for QoS Constraints and Monitoring Rules validation
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
   * java representation of resources used for describing the deployment model
-* **MODAClouds Metrics ObServer 3.0.1** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer)]
+* **MODAClouds Metrics ObServer 3.0.1** [[repo](https://github.com/deib-polimi/modaclouds-metrics-observer/releases)]
   * java library offering the required rest server and required deserialization for receiving monitoring data as observer
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 
