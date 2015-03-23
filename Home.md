@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.4** [[download](https://github.com/deib-polimi/modaclouds-monitoring-manager/releases)]
+* **MODAClouds Monitoring Manager 1.5** [[download](https://github.com/deib-polimi/modaclouds-monitoring-manager/releases)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[download](http://archive.apache.org/dist/jena/binaries/)]
