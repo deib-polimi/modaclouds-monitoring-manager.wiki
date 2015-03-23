@@ -29,7 +29,7 @@
   * standalone application for data collection of several infrastructure level metrics
 * **MODAClouds Application Level DC 0.6.1** [[download](https://github.com/deib-polimi/modaclouds-app-level-dc/releases)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
-* **MODAClouds QoS Models 2.3** [[download](https://github.com/deib-polimi/modaclouds-qos-models/releases)]
+* **MODAClouds QoS Models 2.4** [[download](https://github.com/deib-polimi/modaclouds-qos-models/releases)]
   * java library for QoS Constraints and Monitoring Rules validation
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
