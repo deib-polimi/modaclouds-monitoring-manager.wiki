@@ -9,7 +9,7 @@
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[download](http://archive.apache.org/dist/jena/binaries/)]
   * rdf storage over HTTP
   * contains deployment model and configuration objects
-* **rsp-services-csparql 0.4.6.2-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
+* **rsp-services-csparql 0.4.6.3-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
   * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), an rdf stream processor over HTTP
   * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
 * **MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
