@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.5** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.6** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[download](http://archive.apache.org/dist/jena/binaries/)]
@@ -21,15 +21,15 @@
   * based on [Graphite](http://graphite.wikidot.com)
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.3.2** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.3.3** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
 * **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
-* **MODAClouds Application Level DC 0.6.1** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.6.2** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
-* **MODAClouds QoS Models 2.4** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
+* **MODAClouds QoS Models 2.4.1** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
   * creation of Monitoring Rules from QoS Constraints
   * serialization and deserialization of QoS Constraints and Monitoring Rules
@@ -39,6 +39,12 @@
   * a CSV observer is provided as example and for testing purpose, which serializes monitoring data in csv format on the standard output
 
 ## How to start the platform server
+
+### Using Vagrant
+
+Instructions [here](https://github.com/deib-polimi/modaclouds-monitoring-manager/blob/master/doc/user-manual.md#ready-to-go-monitoring-platform-with-vagrant).
+
+### Manually
 1. Launch the KB
 
   ```
@@ -60,10 +66,12 @@
 
 4. Launch the Metrics Explorer: instructions [here](https://dev.modaclouds.eu/redmine/projects/modaclouds/repository/entry/WP6/InternalDocs/metric-explorer-installation.pdf)
 
-## How to launch the MODAClouds Data Collector
-Instructions [here](https://github.com/imperial-modaclouds/modaclouds-data-collectors#installation)
-
 ## Usage
+
+### Data Collectors
+
+* Infrastructure Data Collectors: instructions [here](https://github.com/imperial-modaclouds/modaclouds-data-collectors#installation)
+* Application Level Data Collectors: instructions [here](https://github.com/deib-polimi/modaclouds-app-level-dc/blob/master/doc/user-manual.md)
 
 ### How to keep the deployment model updated
 In order for the platform to work, the Monitoring Platform must be aware of the deployment model, which must be kept updated with the real system.
