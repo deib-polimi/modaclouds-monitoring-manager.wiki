@@ -3,7 +3,7 @@
 ## Components
 
 ### Server side
-* **MODAClouds Monitoring Manager 1.6** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
+* **MODAClouds Monitoring Manager 1.7** [[repo](https://github.com/deib-polimi/modaclouds-monitoring-manager)]
   * offers a rest interface for interacting with the platform
   * configures and orchestrate the all platform
 * **Apache Jena Fuseki 1.1.1** (Knowledge Base) [[download](http://archive.apache.org/dist/jena/binaries/)]
@@ -12,22 +12,22 @@
 * **rsp-services-csparql 0.4.6.3-modaclouds** (Deterministic Data Analyzer) [[repo](https://github.com/deib-polimi/rsp-services-csparql)]
   * customization for MODAClouds project of [rsp-services-csparql](https://github.com/streamreasoning/rsp-services-csparql), an rdf stream processor over HTTP
   * filters and analyzes monitoring data for verifying conditions and/or producing new metrics through simple aggregations
-* **MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
+* **[OPTIONAL] MODAClouds Matlab Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
-* **MODAClouds Weka Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka)]
+* **[OPTIONAL] MODAClouds Weka Statistical Data Analyzer** (ongoing integration with new version of the platform) [[repo](https://github.com/imperial-modaclouds/modaclouds-sda-weka)]
   * analyzes monitoring data for producing new metrics through statistical aggregations
-* **MODAClouds Metrics Explorer** [[repo](https://bitbucket.org/vmunteanu/modaclouds-metric-explorer)]
+* **[OPTIONAL] MODAClouds Metrics Explorer** [[repo](https://bitbucket.org/vmunteanu/modaclouds-metric-explorer)]
   * a tool for rendering monitoring data through a webapp
   * based on [Graphite](http://graphite.wikidot.com)
 
 ### Client side
-* **MODAClouds Data Collector Factory 0.3.3** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
+* **MODAClouds Data Collector Factory 0.3.4** [[repo](https://github.com/deib-polimi/modaclouds-data-collector-factory)]
   * java library for creating new data collectors or adapting existing ones
   * offers an high level interface for interacting with the platform
   * maintains the data collector configuration updated and local
 * **MODAClouds Data Collector 1.2** [[repo](https://github.com/imperial-modaclouds/modaclouds-data-collectors)]
   * standalone application for data collection of several infrastructure level metrics
-* **MODAClouds Application Level DC 0.6.2** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
+* **MODAClouds Application Level DC 0.6.3** [[repo](https://github.com/deib-polimi/modaclouds-app-level-dc)]
   * java library for collecting monitoring data at application level by means of aspect oriented programming
 * **MODAClouds QoS Models 2.4.1** [[repo](https://github.com/deib-polimi/modaclouds-qos-models)]
   * java library for QoS Constraints and Monitoring Rules validation
